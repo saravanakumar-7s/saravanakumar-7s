@@ -1,4 +1,4 @@
-# Hi, I'm Saravana Kumar 👋
+# Hi, I'm Saravanakumar 👋
 
 ## 👨‍💻 Who am I?
 
